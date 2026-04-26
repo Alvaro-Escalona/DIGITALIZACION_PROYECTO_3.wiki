@@ -31,8 +31,8 @@ Transversor was created to simplify the workflow of translating technical and ac
 ## ⚖️ License and Releases
 This project is officially licensed under the **MIT License**, ensuring open-source transparency and collaboration, following the same standard as the Aphra project.
 
-* **License:** You can view the full license terms in the [LICENSE](./LICENSE) file at the root of this repository.
-* **Releases:** The first stable version of the software is available here: [🚀 View Latest Release](https://github.com/Alvaro-Escalona/Proyecto_Digitalizacion/releases)
+* **License:** You can view the full license terms in the [LICENSE](https://github.com/Alvaro-Escalona/Proyecto_Digitalizacion/blob/main/Proyecto3/LICENSE) file at the root of this repository.
+* **Releases:** The first stable version of the software is available here: [🚀 View Latest Release](https://github.com/Alvaro-Escalona/Proyecto_Digitalizacion/releases/tag/v1.0.0)
 
 ---
 
