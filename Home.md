@@ -10,7 +10,7 @@ Welcome to the official documentation for **Transversor**, an AI-powered PDF tra
 ## 🌐 Code Technical Documentation
 Detailed automatic documentation has been generated following the **PEP 257** standard using the **pdoc** tool. This web portal allows you to explore the class hierarchy, functions, arguments, and data types of the main script.
 
-* **Web Access:** [👉 Click here to view the Online Documentation](https://alvaro-escalona.github.io/Proyecto_Digitalizacion/transversor.html)
+* **Web Access:** [👉 Click here to view the Online Documentation](https://alvaro-escalona.github.io/DIGITALIZACION_PROYECTO_3/transversor.html)
 
 ---
 
