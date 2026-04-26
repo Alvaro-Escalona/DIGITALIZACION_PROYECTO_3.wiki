@@ -17,7 +17,8 @@ Follow these steps to get the project running on your machine:
 ### 1. Clone the Repository
 ```bash
 git clone [https://github.com/AlvaroEC/transversor.git](https://github.com/AlvaroEC/transversor.git)
-cd transversor ```
+cd transversor 
+```
 
 ### 2. Create a Virtual Environment (Recommended)
 It is highly recommended to use a virtual environment to avoid dependency conflicts.
@@ -29,17 +30,20 @@ python -m venv venv
 # Windows:
 .\venv\Scripts\activate
 # Mac/Linux:
-source venv/bin/activate ```
+source venv/bin/activate 
+```
 
 ### 3. Install Dependencies
 Install all required libraries using the provided requirements file:
 ```bash 
-pip install -r requirements.txt ```
+pip install -r requirements.txt 
+```
 
 ### 🚀 Running the Application
 Once the setup is complete, you can launch the Gradio interface locally:
 ```bash
 python app.py
+```
 
 ### 🧪 Testing and Troubleshooting
 Missing dependencies: If you encounter an "ImportError", double-check that you have activated the virtual environment and installed the requirements.
