@@ -54,4 +54,4 @@ Translation Limits: Remember that for local testing, the 5,000-character limit p
 
 --
 
-If you wish to contribute to the code, please refer to the [CONTRIBUTING.md](https://www.google.com/search?q=https://github.com/AlvaroEC/transversor/blob/main/CONTRIBUTING.md) file in the main repository.
+If you wish to contribute to the code, please refer to the [CONTRIBUTING.md](https://github.com/Alvaro-Escalona/Proyecto_Digitalizacion/blob/main/Proyecto3/CONTRIBUTING.md) file in the main repository.
