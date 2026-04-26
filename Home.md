@@ -25,3 +25,18 @@ Transversor was created to simplify the workflow of translating technical and ac
 
 ---
 *Looking for the DevLog? The development journey will be documented in the upcoming sections.*
+
+---
+
+## ⚖️ License and Releases
+This project is officially licensed under the **MIT License**, ensuring open-source transparency and collaboration, following the same standard as the Aphra project.
+
+* **License:** You can view the full license terms in the [LICENSE](./LICENSE) file at the root of this repository.
+* **Releases:** The first stable version of the software is available here: [🚀 View Latest Release](https://github.com/Alvaro-Escalona/Proyecto_Digitalizacion/releases)
+
+---
+
+### 📦 Release Versioning (v1.0.0)
+* **Status:** Stable and deployed.
+* **Core Features:** Full PDF translation logic, multi-format export (PDF/DOCX), and integrated GUI.
+* **Deployment:** Integrated with GitHub Actions for automatic documentation updates.
