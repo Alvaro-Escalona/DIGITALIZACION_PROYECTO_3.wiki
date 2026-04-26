@@ -19,6 +19,7 @@ Follow these steps to get the project running on your machine:
 git clone [https://github.com/AlvaroEC/transversor.git](https://github.com/AlvaroEC/transversor.git)
 cd transversor
 
+
 ### 2. Create a Virtual Environment (Recommended)
 It is highly recommended to use a virtual environment to avoid dependency conflicts.
 ```bash
