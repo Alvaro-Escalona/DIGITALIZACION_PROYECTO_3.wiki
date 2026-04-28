@@ -24,9 +24,6 @@ Detailed automatic documentation has been generated following the **PEP 257** st
 Transversor was created to simplify the workflow of translating technical and academic documents while maintaining a clean, professional output format. By leveraging **Gradio** for the interface and **Deep Translator** for the engine, we provide a high-performance solution for small-scale projects.
 
 ---
-*Looking for the DevLog? The development journey will be documented in the upcoming sections.*
-
----
 
 ## ⚖️ License and Releases
 This project is officially licensed under the **MIT License**, ensuring open-source transparency and collaboration, following the same standard as the Aphra project.
